@@ -25,6 +25,21 @@ php artisan serve
 
 Open `http://127.0.0.1:8000`. The default configuration uses SQLite. To deliver password-reset emails, configure a mail transport in `.env`; Laravel's local default writes them to the application log.
 
+## Deploy the Laravel app
+
+This project includes server-rendered Laravel pages, authentication, and database-backed forms, so a standard Netlify static-site deployment cannot run the full app. Use a PHP-capable host such as Render and connect the private GitHub repository.
+
+The `Dockerfile` builds the Vite assets, serves Laravel with Apache on port `10000`, and runs database migrations at startup. For a production deployment:
+
+1. Create a PostgreSQL database and a Docker web service from the `main` branch. Use a region shared by both services.
+2. Configure these web-service environment variables: `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL` (the deployed URL), `APP_KEY`, `DB_CONNECTION=pgsql`, `DB_URL` (the database's internal connection string), `FILESYSTEM_DISK=public`, `SESSION_DRIVER=database`, `CACHE_STORE=database`, `QUEUE_CONNECTION=database`, `LOG_CHANNEL=stderr`, and `SESSION_SECURE_COOKIE=true`.
+3. Generate `APP_KEY` with `php artisan key:generate --show` and add it as a secret environment variable. Do not commit it.
+4. Attach persistent storage mounted at `/var/www/html/storage/app/public` so uploaded property photos survive deploys and restarts.
+5. After the first deploy, optionally run `php artisan db:seed --force` once to add the six sample listings. The seeder updates those sample records, so do not rerun it after editing them in production.
+6. Configure SMTP environment variables if contact and password-reset emails must be delivered. The default mailer logs messages instead of delivering them.
+
+Production databases and persistent storage may incur charges. Review the host's current pricing before creating services. No hosting services or billing settings are created by this repository.
+
 ## Included flows
 
 - Search by city, village, area or locality, with filters for sale/rent, property type, budget and bedrooms.
