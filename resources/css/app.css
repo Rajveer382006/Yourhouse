@@ -138,7 +138,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .footer-bottom span:last-child span { padding-left: 4px; color: #c4cbaa; }
 .empty-state { padding: 45px 0; color: var(--muted); }
 
-/* Property search */
 .listing-intro { padding-top: 74px; padding-bottom: 44px; text-align: center; }
 .listing-intro .eyebrow { justify-content: center; }
 .listing-intro h1 { margin: 17px 0 10px; font-family: var(--serif); font-size: clamp(39px,5vw,59px); font-weight: 500; letter-spacing: -2px; }
@@ -170,7 +169,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .pagination-wrap nav > div:last-child > span, .pagination-wrap nav > div:last-child > a { display: inline-flex; min-width: 38px; min-height: 38px; align-items: center; justify-content: center; margin-right: 5px; border: 1px solid var(--line); background: #fff; font-size: 12px; }
 .pagination-wrap nav span[aria-current="page"] span { background: var(--olive); color: #fff; }
 
-/* Property details */
 .detail-shell { padding-top: 35px; padding-bottom: 65px; }
 .back-link { display: inline-flex; align-items: center; gap: 9px; color: #74766c; font-size: 11px; transition: color .2s; }
 .back-link:hover { color: var(--olive-dark); }
@@ -208,7 +206,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .seller-note span { color: var(--olive); }
 .detail-similar { padding-top: 45px; }
 
-/* Sign in and account creation */
 .auth-page { display: grid; min-height: 690px; grid-template-columns: 1fr 1fr; }
 .auth-photo { position: relative; min-height: 690px; overflow: hidden; background: #737766; }
 .auth-photo > img { position: absolute; inset: 0; height: 100%; object-fit: cover; }
@@ -360,7 +357,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
-/* Property submission wizard */
 [hidden] { display: none !important; }
 .listing-wizard-page { min-height: calc(100vh - 88px); padding: 38px 20px 82px; background: #f3f2ec; }
 .wizard-shell { width: min(850px,100%); margin: 0 auto; }
@@ -456,7 +452,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .wizard-footnote { display: flex; align-items: center; justify-content: center; gap: 7px; margin: 20px 0 0; color: #85867e; font-size: 9px; text-align: center; }
 .wizard-footnote span { color: #95805c; }
 
-/* Contact page */
 .contact-hero { position: relative; overflow: hidden; padding: 74px 24px 67px; background: #efeee7; text-align: center; }
 .contact-hero::after { position: absolute; top: -75px; right: calc(50% - 480px); width: 230px; height: 230px; border: 1px solid #8a93752b; border-radius: 50%; content: ''; }
 .contact-hero-inner { position: relative; z-index: 1; width: min(680px,100%); margin: auto; }
@@ -538,7 +533,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     .footer-main > a:not(.brand) { font-size: 10px; }
 }
 
-/* About page */
 .about-page-hero { display: grid; width: min(1240px,calc(100% - 104px)); min-height: 580px; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(35px,8vw,110px); margin: 0 auto; padding: 72px 0; }
 .about-page-hero-copy h1 { max-width: 510px; margin: 22px 0 17px; font-family: var(--serif); font-size: clamp(45px,5.3vw,67px); font-weight: 500; letter-spacing: -2.2px; line-height: 1.15; }
 .about-page-hero-copy h1 em { color: var(--olive); font-weight: 500; }
