@@ -6,7 +6,7 @@
 <section class="hero">
     <div class="hero-copy">
         <div class="eyebrow"><span class="eyebrow-line"></span> A better way to find home</div>
-        <h1>તમારા મનનું<br>ઘર <span>શોધો.</span></h1>
+        <h1>Find the place that <br>feels <span> like yours.</span></h1>
         <p class="hero-intro">Find the place that feels like you. Discover thoughtfully chosen homes, apartments and land across Gujarat.</p>
         <form class="hero-search" action="{{ route('properties.index') }}" method="GET">
             <span class="search-pin" aria-hidden="true">
